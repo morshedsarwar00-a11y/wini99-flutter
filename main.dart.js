@@ -100874,7 +100874,7 @@ s=s==null?null:s.e==="super_admin"
 return s===!0},
 gaEi(){var s=this.cn
 if(s==null)return!1
-return A.aPh(s,"1.5.8")},
+return A.aPh(s,"1.5.9")},
 ga4T(){var s,r=this.aa
 if(r==null)return!1
 s=this.ay
@@ -104553,7 +104553,7 @@ A.ath.prototype={
 $1(a){return this.a.a.c.eG()},
 $S:7}
 A.ati.prototype={
-$1(a){if(a==="lottery-admin"){A.a4M("https://www.wini99.com/")
+$1(a){if(a==="lottery-admin"){A.a4M("https://www.wini99.com/#admin")
 return}this.a.a.c.uo(a)},
 $S:14}
 A.atj.prototype={

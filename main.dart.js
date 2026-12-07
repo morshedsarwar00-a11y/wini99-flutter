@@ -100112,7 +100112,7 @@ l2(a,b,c,d){return this.aqz(a,b,c,d)},
 aqy(a,b){return this.l2(a,b,!0,null)},
 aqz(a,b,c,d){var s=0,r=A.q(t.Wd),q,p=this,o,n,m,l,k,j
 var $async$l2=A.r(function(e,f){if(e===1)return A.n(f,r)
-while(true)switch(s){case 0:n=A.fY("https://lucky-low-api-production.up.railway.app/api"+b,0,null)
+while(true)switch(s){case 0:n=A.fY("https://www.wini99.com/api"+b,0,null)
 s=c?3:5
 break
 case 3:s=6
@@ -100174,7 +100174,7 @@ var $async$vJ=A.r(function(a,b){if(a===1){o.push(b)
 s=p}while(true)switch(s){case 0:p=4
 i=t.N
 s=7
-return A.h(n.a.mi("POST",A.fY("https://lucky-low-api-production.up.railway.app/api/auth/refresh",0,null),A.ah(["Accept","application/json"],i,i),null,null).uK(0,n.e),$async$vJ)
+return A.h(n.a.mi("POST",A.fY("https://www.wini99.com/api/auth/refresh",0,null),A.ah(["Accept","application/json"],i,i),null,null).uK(0,n.e),$async$vJ)
 case 7:m=b
 if(m.b<200||m.b>=300){q=!1
 s=1
@@ -100994,7 +100994,7 @@ s=s==null?null:s.e==="super_admin"
 return s===!0},
 gaEn(){var s=this.ec
 if(s==null)return!1
-return A.aPs(s,"1.5.12")},
+return A.aPs(s,"1.5.13")},
 ga4U(){var s,r=this.bo
 if(r==null)return!1
 s=this.ay
